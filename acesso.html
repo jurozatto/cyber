@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ACESSO À INVESTIGAÇÃO | CYBER CRIME UNIT</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="acesso-page">
+
+    <header class="acesso-header">
+        <a href="index.html" class="logo-cartilha">
+            <span class="logo-simbolo">CCU</span>
+            <span>CYBER CRIME UNIT</span>
+        </a>
+
+        <div class="status-sistema">
+            <span class="status-ponto"></span>
+            SISTEMA OPERACIONAL
+        </div>
+    </header>
+
+    <main class="acesso-main">
+
+        <div class="acesso-container">
+
+            <div class="acesso-identificador">
+                <span class="linha-identificador"></span>
+                <span>PROTOCOLO DE AUTENTICAÇÃO // 001</span>
+                <span class="linha-identificador"></span>
+            </div>
+
+            <div class="acesso-icone">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L20 5V11C20 16.5 16.5 20 12 22C7.5 20 4 16.5 4 11V5L12 2Z"
+                        stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M9 12L11 14L15.5 9.5"
+                        stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+
+            <p class="acesso-label">ACESSO RESTRITO</p>
+
+            <h1>IDENTIFIQUE-SE,<br><span>AGENTE.</span></h1>
+
+            <p class="acesso-descricao">
+                Antes de iniciar a operação, precisamos identificar
+                você em nosso sistema.
+            </p>
+
+            <div class="acesso-aviso">
+                <span class="aviso-icone">!</span>
+                <p>
+                    Utilize um codinome. Não informe seu nome completo
+                    ou qualquer dado pessoal.
+                </p>
+            </div>
+
+            <form id="formAcesso" class="form-acesso">
+
+                <label for="nickname">CODINOME DO AGENTE</label>
+
+                <div class="campo-nickname">
+                    <span class="arroba">@</span>
+
+                    <input
+                        type="text"
+                        id="nickname"
+                        name="nickname"
+                        placeholder="Ex: CyberWolf"
+                        maxlength="16"
+                        autocomplete="off"
+                        required
+                    >
+                </div>
+
+                <div class="campo-informacao">
+                    <span>●</span>
+                    <p>De 3 a 16 caracteres. Não utilize informações pessoais.</p>
+                </div>
+
+                <button type="submit" class="botao-acessar">
+                    <span>ACESSAR CENTRAL DE OPERAÇÕES</span>
+                    <span class="seta-botao">→</span>
+                </button>
+
+            </form>
+
+            <div class="acesso-rodape">
+                <span>CCU // CYBER CRIME UNIT</span>
+                <span>OPERAÇÃO: NÃO CAIA NA REDE 2</span>
+            </div>
+
+        </div>
+
+        <div class="acesso-decoracao decoracao-1"></div>
+        <div class="acesso-decoracao decoracao-2"></div>
+
+    </main>
+
+    <script>
+        const form = document.getElementById("formAcesso");
+        const campoNickname = document.getElementById("nickname");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const nickname = campoNickname.value.trim();
+
+            if (nickname.length < 3) {
+                alert("Seu codinome precisa ter pelo menos 3 caracteres.");
+                campoNickname.focus();
+                return;
+            }
+
+            if (!/^[a-zA-Z0-9_-]+$/.test(nickname)) {
+                alert("Utilize apenas letras, números, hífen ou underline.");
+                campoNickname.focus();
+                return;
+            }
+
+            sessionStorage.setItem("ccu_nickname", nickname);
+
+            window.location.href = "central.html";
+        });
+    </script>
+
+</body>
+</html>

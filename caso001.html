@@ -1,0 +1,639 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CASE 001 | CYBER CRIME UNIT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="investigacao-page">
+
+<header class="investigacao-header">
+    <a href="central.html" class="central-logo">
+        <span class="central-logo-simbolo">CCU</span>
+        <span>CYBER CRIME UNIT</span>
+    </a>
+
+    <div class="central-status">
+        <span class="status-ponto"></span>
+        INVESTIGAÇÃO EM ANDAMENTO
+    </div>
+
+    <div class="agente-header" id="agenteHeader">AGENTE</div>
+</header>
+
+<main class="investigacao-main">
+
+    <div class="investigacao-topo">
+        <a href="central.html" class="voltar-central">← CENTRAL DE OPERAÇÕES</a>
+        <span class="arquivo-confidencial">ARQUIVO CONFIDENCIAL // CASE 001</span>
+    </div>
+
+    <section class="caso-apresentacao">
+        <div>
+            <span class="caso-identificador">INVESTIGAÇÃO 001 / ENGENHARIA SOCIAL</span>
+            <h1>IDENTIDADE <span>FALSA.</span></h1>
+            <p>
+                Uma pessoa está se passando por alguém conhecido para
+                solicitar uma transferência bancária. Sua missão é descobrir
+                o que está acontecendo antes que a vítima faça o PIX.
+            </p>
+        </div>
+
+        <div class="caso-alerta">
+            <span class="alerta-simbolo">!</span>
+            <div>
+                <strong>AMEAÇA IDENTIFICADA</strong>
+                <small>IMPERSONAÇÃO DIGITAL</small>
+            </div>
+        </div>
+    </section>
+
+    <section class="progresso-investigacao">
+        <div class="progresso-info">
+            <span id="etapaTexto">ETAPA 01 DE 03 — CLASSIFICAÇÃO</span>
+            <span id="progressoTexto">0% CONCLUÍDO</span>
+        </div>
+        <div class="progresso-trilho">
+            <div id="progressoBarra"></div>
+        </div>
+    </section>
+
+    <!-- ETAPA 1 -->
+
+    <section class="etapa-investigacao ativa" id="etapa1">
+
+        <div class="etapa-cabecalho">
+            <span class="etapa-numero">01</span>
+            <div>
+                <span class="etapa-label">ANÁLISE INICIAL</span>
+                <h2>O QUE ESTÁ ACONTECENDO?</h2>
+                <p>Leia o relatório e identifique a possível ameaça.</p>
+            </div>
+        </div>
+
+        <div class="relatorio-caso">
+            <div class="relatorio-topo">
+                <span>RELATÓRIO DE OCORRÊNCIA</span>
+                <span>STATUS: SOB ANÁLISE</span>
+            </div>
+
+            <p>
+                Uma pessoa recebe mensagens de um número desconhecido.
+                O remetente afirma ser um familiar que trocou de telefone
+                e precisa de dinheiro com urgência.
+            </p>
+
+            <p>
+                A conversa contém uma solicitação de PIX e uma justificativa
+                para não realizar uma ligação naquele momento.
+            </p>
+        </div>
+
+        <h3 class="pergunta-investigacao">
+            Qual ameaça digital melhor descreve essa situação?
+        </h3>
+
+        <div class="opcoes-classificacao">
+
+            <button class="opcao-investigacao" data-value="phishing">
+                <span class="opcao-letra">A</span>
+                <span>
+                    <strong>Phishing</strong>
+                    <small>Fraude que utiliza mensagens ou páginas falsas para obter dados.</small>
+                </span>
+            </button>
+
+            <button class="opcao-investigacao" data-value="identidade">
+                <span class="opcao-letra">B</span>
+                <span>
+                    <strong>Falsa identidade / golpe do número novo</strong>
+                    <small>Alguém se passa por uma pessoa conhecida para pedir dinheiro.</small>
+                </span>
+            </button>
+
+            <button class="opcao-investigacao" data-value="wifi">
+                <span class="opcao-letra">C</span>
+                <span>
+                    <strong>Rede Wi-Fi fraudulenta</strong>
+                    <small>Uma rede falsa tenta obter informações de quem se conecta.</small>
+                </span>
+            </button>
+
+        </div>
+
+        <p class="feedback-investigacao" id="feedback1" aria-live="polite"></p>
+
+        <button class="botao-proxima" id="confirmarEtapa1" disabled>
+            CONFIRMAR CLASSIFICAÇÃO →
+        </button>
+
+    </section>
+
+    <!-- ETAPA 2 -->
+
+    <section class="etapa-investigacao" id="etapa2">
+
+        <div class="etapa-cabecalho">
+            <span class="etapa-numero">02</span>
+            <div>
+                <span class="etapa-label">COLETA DE EVIDÊNCIAS</span>
+                <h2>EXAMINE A CONVERSA.</h2>
+                <p>
+                    Clique nas mensagens que considera suspeitas.
+                    Identifique três evidências relevantes.
+                </p>
+            </div>
+        </div>
+
+        <div class="evidencia-instrucao">
+            <span>◈</span>
+            SELECIONE AS MENSAGENS QUE PODEM INDICAR UMA TENTATIVA DE GOLPE.
+            <strong id="contadorEvidencias">0 / 3 EVIDÊNCIAS</strong>
+        </div>
+
+        <div class="celular-conversa">
+
+            <div class="celular-topo">
+                <div class="contato-avatar">?</div>
+                <div class="contato-info">
+                    <strong>Contato desconhecido</strong>
+                    <small>+55 (24) 9XXXX-XXXX</small>
+                </div>
+                <span class="contato-status">●</span>
+            </div>
+
+            <div class="conversa-corpo">
+
+                <div class="data-conversa">HOJE, 14:32</div>
+
+                <div class="mensagem recebida evidencia" data-evidencia="falso1" tabindex="0" role="button" aria-pressed="false">
+                    Oi! Tudo bem?
+                    <small>14:32</small>
+                </div>
+
+                <div class="mensagem recebida evidencia" data-evidencia="numero" tabindex="0" role="button" aria-pressed="false">
+                    Troquei de número, salva esse aqui!
+                    <small>14:33</small>
+                </div>
+
+                <div class="mensagem enviada">
+                    Oi! Quem está falando?
+                    <small>14:34</small>
+                </div>
+
+                <div class="mensagem recebida">
+                    Sou eu! Seu primo. Depois te explico melhor.
+                    <small>14:34</small>
+                </div>
+
+                <div class="mensagem recebida evidencia" data-evidencia="pix" tabindex="0" role="button" aria-pressed="false">
+                    Preciso que você faça um PIX pra mim agora. É urgente!
+                    <small>14:35</small>
+                </div>
+
+                <div class="mensagem enviada">
+                    Quanto você precisa?
+                    <small>14:35</small>
+                </div>
+
+                <div class="mensagem recebida">
+                    R$ 850. Te mando de volta ainda hoje.
+                    <small>14:36</small>
+                </div>
+
+                <div class="mensagem recebida evidencia" data-evidencia="ligacao" tabindex="0" role="button" aria-pressed="false">
+                    Não consigo atender ligação agora. Só faz o PIX, por favor.
+                    <small>14:37</small>
+                </div>
+
+                <div class="mensagem enviada evidencia" data-evidencia="falso2" tabindex="0" role="button" aria-pressed="false">
+                    Vou tentar te ligar rapidinho.
+                    <small>14:38</small>
+                </div>
+
+                <div class="mensagem recebida">
+                    NÃO! Estou ocupado. Preciso disso agora!
+                    <small>14:38</small>
+                </div>
+
+            </div>
+
+            <div class="conversa-rodape">
+                <span>CONVERSA SIMULADA PARA FINS EDUCATIVOS</span>
+            </div>
+
+        </div>
+
+        <div class="evidencias-selecionadas" id="listaEvidencias">
+            <span>NENHUMA EVIDÊNCIA SELECIONADA</span>
+        </div>
+
+        <p class="feedback-investigacao" id="feedback2" aria-live="polite"></p>
+
+        <button class="botao-proxima" id="confirmarEtapa2" disabled>
+            FINALIZAR COLETA DE EVIDÊNCIAS →
+        </button>
+
+    </section>
+
+    <!-- ETAPA 3 -->
+
+    <section class="etapa-investigacao" id="etapa3">
+
+        <div class="etapa-cabecalho">
+            <span class="etapa-numero">03</span>
+            <div>
+                <span class="etapa-label">TOMADA DE DECISÃO</span>
+                <h2>QUAL SERÁ SUA AÇÃO?</h2>
+                <p>
+                    Você identificou sinais suspeitos. Agora precisa decidir
+                    como agir diante dessa situação.
+                </p>
+            </div>
+        </div>
+
+        <div class="decisao-cenario">
+            <span>SIMULAÇÃO // MOMENTO CRÍTICO</span>
+            <p>
+                O remetente insiste no pagamento e afirma que está
+                passando por uma emergência. Você ainda não confirmou
+                a identidade da pessoa.
+            </p>
+        </div>
+
+        <h3 class="pergunta-investigacao">
+            Qual é a atitude mais segura?
+        </h3>
+
+        <div class="opcoes-decisao">
+
+            <button class="opcao-investigacao" data-decisao="errada1">
+                <span class="opcao-letra">A</span>
+                <span>
+                    <strong>Fazer o PIX para ajudar rapidamente.</strong>
+                    <small>A pessoa parece conhecida e está com urgência.</small>
+                </span>
+            </button>
+
+            <button class="opcao-investigacao" data-decisao="correta">
+                <span class="opcao-letra">B</span>
+                <span>
+                    <strong>Confirmar a identidade por outro canal.</strong>
+                    <small>Ligar para o número que você já conhece ou falar pessoalmente com a pessoa.</small>
+                </span>
+            </button>
+
+            <button class="opcao-investigacao" data-decisao="errada2">
+                <span class="opcao-letra">C</span>
+                <span>
+                    <strong>Pedir uma foto ou documento pelo próprio WhatsApp.</strong>
+                    <small>Usar somente a conversa atual para confirmar a identidade.</small>
+                </span>
+            </button>
+
+        </div>
+
+        <p class="feedback-investigacao" id="feedback3" aria-live="polite"></p>
+
+        <button class="botao-proxima" id="finalizarCaso" disabled>
+            CONCLUIR INVESTIGAÇÃO →
+        </button>
+
+    </section>
+
+    <!-- RESULTADO -->
+
+    <section class="resultado-caso" id="resultadoCaso">
+
+        <div class="resultado-simbolo">✓</div>
+
+        <span class="resultado-identificador">RELATÓRIO FINAL // CASE 001</span>
+
+        <h2>INVESTIGAÇÃO <span>CONCLUÍDA.</span></h2>
+
+        <p class="resultado-mensagem" id="resultadoMensagem"></p>
+
+        <div class="resultado-pontuacao">
+            <span>PONTUAÇÃO NESTE CASO</span>
+            <strong id="pontuacaoCaso">0/3</strong>
+            <small id="classificacaoCaso"></small>
+        </div>
+
+        <div class="resultado-detalhes" id="resultadoDetalhes"></div>
+
+        <div class="resultado-explicacao">
+            <span>LIÇÃO DO CASO</span>
+            <p>
+                Nunca faça transferências com base apenas em mensagens.
+                Entre em contato com a pessoa por um número que você já
+                conhece e confirme a solicitação por outro canal.
+            </p>
+        </div>
+
+        <div class="resultado-acoes">
+            <a href="central.html" class="botao-proxima">
+                VOLTAR À CENTRAL DE OPERAÇÕES →
+            </a>
+            <a href="cartilha.html" class="link-cartilha">
+                CONSULTAR CARTILHA DE SEGURANÇA
+            </a>
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="central-footer">
+    CYBER CRIME UNIT © 2026 | OPERAÇÃO: NÃO CAIA NA REDE 2
+</footer>
+
+<script>
+(() => {
+    const nickname = sessionStorage.getItem("ccu_nickname");
+
+    if (!nickname) {
+        window.location.href = "acesso.html";
+        return;
+    }
+
+    document.getElementById("agenteHeader").textContent =
+        "◈ " + nickname.toUpperCase();
+
+    const etapas = [
+        document.getElementById("etapa1"),
+        document.getElementById("etapa2"),
+        document.getElementById("etapa3")
+    ];
+
+    const etapaTexto = document.getElementById("etapaTexto");
+    const progressoTexto = document.getElementById("progressoTexto");
+    const progressoBarra = document.getElementById("progressoBarra");
+
+    let etapaAtual = 0;
+    let classificacaoCorreta = false;
+    let evidenciasSelecionadas = new Set();
+    let decisaoCorreta = false;
+
+    let pistasCorretas = false, travado1 = false, travado2 = false, travado3 = false;
+    const textoEvidencia = k => {
+        const e = document.querySelector('[data-evidencia="' + k + '"]');
+        const s = e.innerText.replace(/\s+/g, " ").trim();
+        return s.length > 42 ? s.slice(0, 42) + "…" : s;
+    };
+    const nomesEvidencias = {
+        numero: "Número desconhecido / troca de número",
+        pix: "Pedido urgente de transferência",
+        ligacao: "Recusa em confirmar identidade por ligação"
+    };
+
+    const mensagensEtapas = [
+        "ETAPA 01 DE 03 — CLASSIFICAÇÃO",
+        "ETAPA 02 DE 03 — COLETA DE EVIDÊNCIAS",
+        "ETAPA 03 DE 03 — TOMADA DE DECISÃO"
+    ];
+
+    function atualizarProgresso() {
+        const percentual = [0, 33, 66][etapaAtual];
+
+        etapaTexto.textContent = mensagensEtapas[etapaAtual];
+        progressoTexto.textContent = percentual + "% CONCLUÍDO";
+        progressoBarra.style.width = percentual + "%";
+    }
+
+    function mostrarEtapa(numero) {
+        etapas.forEach((etapa, indice) => {
+            etapa.classList.toggle("ativa", indice === numero);
+        });
+
+        etapaAtual = numero;
+        atualizarProgresso();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // ETAPA 1: CLASSIFICAÇÃO
+
+    const opcoesClassificacao = document.querySelectorAll(
+        "#etapa1 .opcao-investigacao"
+    );
+
+    const botaoEtapa1 = document.getElementById("confirmarEtapa1");
+    const feedback1 = document.getElementById("feedback1");
+
+    opcoesClassificacao.forEach(opcao => {
+        opcao.addEventListener("click", () => {
+            opcoesClassificacao.forEach(item =>
+                item.classList.remove("selecionada")
+            );
+
+            opcao.classList.add("selecionada");
+
+            classificacaoCorreta =
+                opcao.dataset.value === "identidade";
+
+            botaoEtapa1.disabled = false;
+        });
+    });
+
+    botaoEtapa1.addEventListener("click", () => {
+        if (!travado1) {
+            travado1 = true;
+            opcoesClassificacao.forEach(o => o.disabled = true);
+            feedback1.textContent = classificacaoCorreta ? "Classificação correta. Você identificou uma tentativa de falsa identidade." : "Essa classificação não corresponde ao cenário. Analise novamente o relatório.";
+            feedback1.className = "feedback-investigacao " + (classificacaoCorreta ? "correto" : "incorreto");
+            botaoEtapa1.textContent = "CONTINUAR →";
+            return;
+        }
+        mostrarEtapa(1);
+    });
+
+    // ETAPA 2: EVIDÊNCIAS
+
+    const mensagens = document.querySelectorAll(".mensagem.evidencia");
+    const contador = document.getElementById("contadorEvidencias");
+    const listaEvidencias = document.getElementById("listaEvidencias");
+    const botaoEtapa2 = document.getElementById("confirmarEtapa2");
+    const feedback2 = document.getElementById("feedback2");
+
+    function alternarEvidencia(mensagem) {
+        if (travado2) return;
+        const chave = mensagem.dataset.evidencia;
+
+        if (evidenciasSelecionadas.has(chave)) {
+            evidenciasSelecionadas.delete(chave);
+            mensagem.classList.remove("marcada");
+            mensagem.setAttribute("aria-pressed", "false");
+        } else {
+            if (evidenciasSelecionadas.size >= 3) {
+                feedback2.textContent =
+                    "Você já selecionou três evidências. Remova uma para escolher outra.";
+                feedback2.className = "feedback-investigacao incorreto";
+                return;
+            }
+
+            evidenciasSelecionadas.add(chave);
+            mensagem.classList.add("marcada");
+            mensagem.setAttribute("aria-pressed", "true");
+        }
+
+        contador.textContent =
+            evidenciasSelecionadas.size + " / 3 EVIDÊNCIAS";
+
+        if (evidenciasSelecionadas.size === 0) {
+            listaEvidencias.innerHTML =
+                "<span>NENHUMA EVIDÊNCIA SELECIONADA</span>";
+        } else {
+            listaEvidencias.innerHTML = "";
+
+            evidenciasSelecionadas.forEach(item => {
+                const tag = document.createElement("span");
+                tag.textContent = "✓ " + textoEvidencia(item);
+                listaEvidencias.appendChild(tag);
+            });
+        }
+
+        botaoEtapa2.disabled = evidenciasSelecionadas.size !== 3;
+        feedback2.textContent = "";
+    }
+
+    mensagens.forEach(mensagem => {
+        mensagem.addEventListener("click", () => {
+            alternarEvidencia(mensagem);
+        });
+
+        mensagem.addEventListener("keydown", event => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                alternarEvidencia(mensagem);
+            }
+        });
+    });
+
+    botaoEtapa2.addEventListener("click", () => {
+        if (travado2) { mostrarEtapa(2); return; }
+        const esperadas = ["numero", "pix", "ligacao"];
+        const acertos = esperadas.filter(i => evidenciasSelecionadas.has(i)).length;
+        pistasCorretas = acertos === 3 && evidenciasSelecionadas.size === 3;
+        travado2 = true;
+        document.querySelectorAll("[data-evidencia]").forEach(el => {
+            const real = esperadas.includes(el.dataset.evidencia);
+            el.style.outline = real ? "2px solid #37C978" : (evidenciasSelecionadas.has(el.dataset.evidencia) ? "2px solid #E53945" : "");
+        });
+        feedback2.textContent = pistasCorretas
+            ? "Todas as evidências principais foram identificadas."
+            : "Você identificou " + acertos + " de 3 evidências principais. Verde = evidência real; vermelho = seleção incorreta.";
+        feedback2.className = "feedback-investigacao " + (pistasCorretas ? "correto" : "incorreto");
+        botaoEtapa2.textContent = "CONTINUAR →";
+    });
+
+    // ETAPA 3: DECISÃO
+
+    const opcoesDecisao = document.querySelectorAll(
+        "#etapa3 .opcao-investigacao"
+    );
+
+    const botaoFinalizar = document.getElementById("finalizarCaso");
+    const feedback3 = document.getElementById("feedback3");
+
+    opcoesDecisao.forEach(opcao => {
+        opcao.addEventListener("click", () => {
+            opcoesDecisao.forEach(item =>
+                item.classList.remove("selecionada")
+            );
+
+            opcao.classList.add("selecionada");
+
+            decisaoCorreta = opcao.dataset.decisao === "correta";
+
+            botaoFinalizar.disabled = false;
+        });
+    });
+
+    botaoFinalizar.addEventListener("click", () => {
+        if (!travado3) {
+            travado3 = true;
+            opcoesDecisao.forEach(o => o.disabled = true);
+            feedback3.textContent = decisaoCorreta ? "Decisão segura. Confirme a identidade por um canal independente." : "Essa atitude não é suficiente para confirmar a identidade. Tente novamente.";
+            feedback3.className = "feedback-investigacao " + (decisaoCorreta ? "correto" : "incorreto");
+            botaoFinalizar.textContent = "VER RESULTADO DO CASO →";
+            return;
+        }
+        const pontos =
+            (classificacaoCorreta ? 1 : 0) +
+            (pistasCorretas ? 1 : 0) +
+            (decisaoCorreta ? 1 : 0);
+
+        const chaveCaso = "ccu_caso001";
+        const pontuacaoAnterior = Number(
+            sessionStorage.getItem("ccu_score") || 0
+        );
+
+        const casosAnteriores = JSON.parse(
+            sessionStorage.getItem("ccu_completed") || "[]"
+        );
+
+        const jaConcluido = casosAnteriores.includes("001");
+        const pontosAnteriores = Number(
+            sessionStorage.getItem(chaveCaso) || 0
+        );
+
+        if (!jaConcluido) {
+            sessionStorage.setItem(
+                "ccu_score",
+                pontuacaoAnterior + pontos
+            );
+
+            casosAnteriores.push("001");
+
+            sessionStorage.setItem(
+                "ccu_completed",
+                JSON.stringify(casosAnteriores)
+            );
+
+            sessionStorage.setItem(chaveCaso, pontos);
+        }
+
+        const pontosFinais = jaConcluido
+            ? pontosAnteriores
+            : pontos;
+
+        document.getElementById("pontuacaoCaso").textContent =
+            pontosFinais + "/3";
+
+        document.getElementById("resultadoMensagem").textContent =
+            pontosFinais === 3
+                ? "Excelente trabalho, agente. Você identificou a ameaça e escolheu a resposta mais segura."
+                : pontosFinais >= 2
+                    ? "Boa investigação. Você reconheceu os principais sinais, mas ainda pode aprimorar sua análise."
+                    : "Investigação concluída. Revise as evidências e aprenda a reconhecer esse tipo de golpe.";
+
+        document.getElementById("classificacaoCaso").textContent =
+            pontosFinais === 3
+                ? "DESEMPENHO: EXCELENTE"
+                : pontosFinais === 2
+                    ? "DESEMPENHO: BOM"
+                    : "DESEMPENHO: EM TREINAMENTO";
+
+        document.getElementById("resultadoDetalhes").innerHTML = `
+            <div><span>CLASSIFICAÇÃO</span><strong>${classificacaoCorreta ? "CORRETA" : "INCORRETA"}</strong></div>
+            <div><span>EVIDÊNCIAS</span><strong>${pistasCorretas ? "IDENTIFICADAS" : "INCOMPLETAS"}</strong></div>
+            <div><span>DECISÃO</span><strong>${decisaoCorreta ? "SEGURA" : "INADEQUADA"}</strong></div>
+        `;
+
+        etapas.forEach(etapa => etapa.classList.remove("ativa"));
+
+        document.querySelector(".progresso-investigacao").style.display = "none";
+        document.getElementById("resultadoCaso").classList.add("ativo");
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    atualizarProgresso();
+
+})();
+</script>
+
+</body>
+</html>
