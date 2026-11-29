@@ -1,205 +1,329 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>CYBER CRIME UNIT | Operação Não Caia na Rede 2</title>
+    <title>CYBER CRIME UNIT</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="index-page">
+<body>
 
-    <!-- CABEÇALHO -->
+    <main class="container">
 
-    <header class="index-header">
+        <!-- CABEÇALHO -->
 
-        <a href="index.html" class="index-logo">
-            <span class="index-logo-simbolo">CCU</span>
+        <header class="header">
 
-            <span class="index-logo-texto">
-                <strong>CYBER CRIME UNIT</strong>
-                <small>UNIDADE DE INVESTIGAÇÃO DIGITAL</small>
+            <div class="logo">
+                <span class="logo-icon">CCU</span>
+
+                <div>
+                    <h1>CYBER CRIME UNIT</h1>
+                    <p>DIGITAL FORENSICS & CYBERSECURITY</p>
+                </div>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                SYSTEM ONLINE
+            </div>
+
+        </header>
+
+
+        <!-- TELA DE ALERTA -->
+
+        <section class="alert-screen" id="alertScreen">
+
+            <div class="alert-icon">!</div>
+
+            <span class="alert-label">
+                SECURITY SYSTEM // INCIDENT 001
             </span>
-        </a>
 
-        <div class="index-status">
-            <span class="status-ponto"></span>
-            SISTEMA ONLINE
-        </div>
+            <h2>ALERTA DE SEGURANÇA DETECTADO</h2>
 
-    </header>
+            <p class="alert-description">
+                Uma atividade suspeita foi identificada em nossa rede.
+                Nossa equipe precisa da sua colaboração para analisar
+                a ocorrência e impedir uma possível ameaça cibernética.
+            </p>
 
-    <!-- CONTEÚDO PRINCIPAL -->
+            <div class="incident-info">
 
-    <main class="index-main">
-
-        <section class="index-hero">
-
-            <!-- TEXTO DE APRESENTAÇÃO -->
-
-            <div class="index-conteudo">
-
-                <div class="index-identificador">
-                    <span class="index-identificador-ponto"></span>
-                    CENTRAL DE INTELIGÊNCIA DIGITAL
+                <div>
+                    <span>PRIORIDADE</span>
+                    <strong class="high">ALTA</strong>
                 </div>
 
-                <span class="index-operacao">
-                    OPERAÇÃO: NÃO CAIA NA REDE 2
+                <div>
+                    <span>STATUS</span>
+                    <strong>AGUARDANDO ANÁLISE</strong>
+                </div>
+
+            </div>
+
+            <button id="startButton">
+                OK, INICIAR MISSÃO
+                <span>→</span>
+            </button>
+
+            <p class="footer-warning">
+                AUTHORIZED ACCESS ONLY // CYBER CRIME UNIT
+            </p>
+
+        </section>
+
+
+        <!-- TELA DA MISSÃO -->
+
+        <section class="mission-screen hidden" id="missionScreen">
+
+            <div class="mission-top">
+                <span>INCIDENT 001</span>
+                <span class="investigation-status">
+                    UNDER INVESTIGATION
+                </span>
+            </div>
+
+
+            <!-- RADAR -->
+
+            <div class="radar-container">
+
+                <div class="radar">
+
+                    <div class="radar-circle circle-one"></div>
+                    <div class="radar-circle circle-two"></div>
+                    <div class="radar-circle circle-three"></div>
+
+                    <div class="radar-line"></div>
+
+                    <div class="radar-center"></div>
+
+                    <span class="radar-point point-one"></span>
+                    <span class="radar-point point-two"></span>
+                    <span class="radar-point point-three"></span>
+
+                </div>
+
+                <span class="radar-label">
+                    SCANNING NETWORK...
                 </span>
 
-                <h1>
-                    NEM TODA AMEAÇA<br>
-                    DIGITAL É <span>VISÍVEL.</span>
-                </h1>
+            </div>
 
-                <p class="index-descricao">
-                    Golpes digitais estão cada vez mais convincentes.
-                    Analise evidências, investigue situações suspeitas
-                    e descubra se você consegue identificar ameaças
-                    antes de se tornar uma vítima.
+
+            <!-- PERGUNTA -->
+
+            <div class="question-content">
+
+                <span class="question-category">
+                    FINAL SECURITY PROTOCOL
+                </span>
+
+                <h2>
+                    ÚLTIMO ALERTA — TENTATIVA DE INVASÃO
+                </h2>
+
+                <p class="question-description">
+                    Detectamos uma tentativa de invasão à conta de um
+                    funcionário da organização. O responsável está
+                    utilizando uma mensagem que simula uma comunicação
+                    oficial do suporte técnico, solicitando informações
+                    confidenciais para liberar o acesso à conta.
                 </p>
 
-                <!-- INFORMAÇÕES DA OPERAÇÃO -->
+                <p class="question-text">
+                    Como a equipe deve proceder diante dessa situação?
+                </p>
 
-                <div class="index-informacoes">
 
-                    <div class="index-informacao">
-                        <strong>04</strong>
-                        <span>CASOS DE INVESTIGAÇÃO</span>
-                    </div>
+                <!-- ALTERNATIVAS -->
 
-                    <div class="index-informacao">
-                        <strong>12</strong>
-                        <span>PONTOS DISPONÍVEIS</span>
-                    </div>
+                <div class="alternatives">
 
-                    <div class="index-informacao">
-                        <strong>01</strong>
-                        <span>MISSÃO DIGITAL</span>
-                    </div>
+                    <button class="alternative" data-answer="A">
+
+                        <span class="alternative-letter">A</span>
+
+                        <span class="alternative-text">
+                            Compartilhar a senha para evitar o bloqueio
+                            da conta.
+                        </span>
+
+                    </button>
+
+
+                    <button class="alternative" data-answer="B">
+
+                        <span class="alternative-letter">B</span>
+
+                        <span class="alternative-text">
+                            Acessar o link enviado para verificar se a
+                            solicitação é verdadeira.
+                        </span>
+
+                    </button>
+
+
+                    <button class="alternative" data-answer="C">
+
+                        <span class="alternative-letter">C</span>
+
+                        <span class="alternative-text">
+                            Não compartilhar informações, verificar a
+                            solicitação por um canal oficial e reportar
+                            a tentativa de fraude.
+                        </span>
+
+                    </button>
 
                 </div>
 
-                <!-- BOTÕES -->
 
-                <div class="index-acoes">
-
-                    <a href="acesso.html" class="index-botao-principal">
-                        INICIAR INVESTIGAÇÃO
-                        <span>→</span>
-                    </a>
-
-                    <a href="cartilha.html" class="index-botao-secundario">
-                        <span>▤</span>
-                        ACESSAR CARTILHA DIGITAL
-                    </a>
-
-                </div>
-
-                <div class="index-aviso">
-                    <span class="status-ponto"></span>
-                    ACESSO DISPONÍVEL • ESCOLHA SEU CODINOME PARA COMEÇAR
-                </div>
+                <button id="confirmButton" disabled>
+                    CONFIRMAR RESPOSTA
+                    <span>→</span>
+                </button>
 
             </div>
 
-            <!-- RADAR DIGITAL -->
+            <p class="mission-footer">
+                CYBER CRIME UNIT // DIGITAL FORENSICS
+            </p>
 
-            <div class="index-visual">
+        </section>
 
-                <div class="index-radar-legenda">
-                    <span>NETWORK SCANNER</span>
-                    <span class="index-radar-ativo">SCANNING...</span>
-                </div>
 
-                <div class="index-radar">
+        <!-- TELA DE RESULTADO -->
 
-                    <div class="index-radar-circulo radar-circulo-1"></div>
-                    <div class="index-radar-circulo radar-circulo-2"></div>
-                    <div class="index-radar-circulo radar-circulo-3"></div>
-                    <div class="index-radar-circulo radar-circulo-4"></div>
+        <section class="result-screen hidden" id="resultScreen">
 
-                    <div class="index-radar-linha-horizontal"></div>
-                    <div class="index-radar-linha-vertical"></div>
+            <div class="result-icon" id="resultIcon">!</div>
 
-                    <div class="index-radar-varredura"></div>
+            <span class="result-label" id="resultLabel">
+                SECURITY ANALYSIS
+            </span>
 
-                    <span class="index-radar-ponto radar-ponto-1"></span>
-                    <span class="index-radar-ponto radar-ponto-2"></span>
-                    <span class="index-radar-ponto radar-ponto-3"></span>
-                    <span class="index-radar-ponto radar-ponto-4"></span>
+            <h2 id="resultTitle">
+                ANÁLISE CONCLUÍDA
+            </h2>
 
-                    <span class="index-radar-alerta alerta-1"></span>
-                    <span class="index-radar-alerta alerta-2"></span>
+            <p class="result-description" id="resultDescription">
+                Resultado da investigação.
+            </p>
 
-                    <div class="index-radar-centro">
-                        <strong>CCU</strong>
-                        <small>MONITORING</small>
+            <div class="result-explanation" id="resultExplanation">
+            </div>
+
+
+            <!-- BOTÃO DE TENTAR NOVAMENTE -->
+
+            <button id="retryButton" class="hidden">
+                TENTAR NOVAMENTE
+                <span>↻</span>
+            </button>
+
+
+            <!-- BOTÃO DE CONTINUAR -->
+
+            <button id="continueButton" class="hidden">
+                CONTINUAR
+                <span>→</span>
+            </button>
+
+
+            <p class="mission-footer">
+                CYBER CRIME UNIT // DIGITAL FORENSICS
+            </p>
+
+        </section>
+
+                <!-- TELA DE CONCLUSÃO -->
+
+        <section class="completion-screen hidden" id="completionScreen">
+
+            <div class="completion-status">
+                <span class="status-dot"></span>
+                OPERATION COMPLETE
+            </div>
+
+            <div class="completion-icon">
+                ✓
+            </div>
+
+            <span class="completion-label">
+                CYBER CRIME UNIT // FINAL REPORT
+            </span>
+
+            <h2>OPERAÇÃO CONCLUÍDA</h2>
+
+            <h3>AMEAÇA NEUTRALIZADA</h3>
+
+            <p class="completion-description">
+                Excelente trabalho, agente! Você identificou a ameaça
+                e escolheu o procedimento adequado para proteger
+                a organização.
+            </p>
+
+            <div class="completion-divider"></div>
+
+            <div class="guide-section">
+
+                <span class="guide-label">
+                    KNOWLEDGE IS YOUR BEST DEFENSE
+                </span>
+
+                <h3>CONTINUE SUA INVESTIGAÇÃO</h3>
+
+                <p>
+                    A segurança digital começa com informação.
+                    Acesse nossa cartilha e aprenda a reconhecer
+                    ameaças, proteger seus dados e evitar golpes
+                    na internet.
+                </p>
+
+                <div class="guide-card">
+
+                    <div class="guide-file-icon">
+                        PDF
+                    </div>
+
+                    <div class="guide-file-info">
+                        <strong>CARTILHA DE CIBERSEGURANÇA</strong>
+                        <span>Material educativo em PDF</span>
                     </div>
 
                 </div>
 
-                <div class="index-radar-rodape">
-                    <span>
-                        <i class="radar-legenda-azul"></i>
-                        SINAL IDENTIFICADO
-                    </span>
-
-                    <span>
-                        <i class="radar-legenda-vermelha"></i>
-                        AMEAÇA DETECTADA
-                    </span>
-                </div>
-
-                <div class="index-alerta">
-
-                    <span class="index-alerta-icone">!</span>
-
-                    <div>
-                        <strong>ATENÇÃO, AGENTE</strong>
-                        <p>Quatro cenários suspeitos aguardam investigação.</p>
-                    </div>
-
-                    <span class="index-alerta-status">04</span>
-
-                </div>
+                <a
+                    href="assets/cartilha.pdf"
+                    class="download-button"
+                    download="cartilha.pdf"
+                >
+                    <span>↓</span>
+                    BAIXAR CARTILHA PDF
+                </a>
 
             </div>
 
-        </section>
+            <p class="completion-footer">
+                CYBER CRIME UNIT | DIGITAL FORENSICS & CYBERSECURITY
+            </p>
 
-        <!-- FAIXA INFORMATIVA -->
-
-        <section class="index-faixa">
-
-            <span>INVESTIGUE</span>
-            <i></i>
-            <span>IDENTIFIQUE</span>
-            <i></i>
-            <span>ANALISE</span>
-            <i></i>
-            <span>PROTEJA-SE</span>
+            <p class="completion-motto">
+                Sua segurança começa com a informação.
+            </p>
 
         </section>
-
     </main>
 
-    <!-- RODAPÉ -->
-
-    <footer class="index-footer">
-
-        <span>CYBER CRIME UNIT © 2026</span>
-
-        <span>OPERAÇÃO DE CONSCIENTIZAÇÃO DIGITAL</span>
-
-        <span>INFORMAR-SE É A PRIMEIRA LINHA DE DEFESA.</span>
-
-    </footer>
+    <script src="script.js"></script>
 
 </body>
 </html>
